@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "226283159018",
+    "firebase_url": "https://futureskill-cbcb3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "futureskill-cbcb3",
+    "storage_bucket": "futureskill-cbcb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226283159018:android:4da83e724d6c10da1bc693",
+        "android_client_info": {
+          "package_name": "com.example.com_web"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "226283159018-9cgj607aqtb0p9koj203qvn9tuf75dla.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.com_web",
+            "certificate_hash": "87cfb94108eccd41e154c4323c380ef405de7ace"
+          }
+        },
+        {
+          "client_id": "226283159018-h70nhj6ebql8kvsg4rip7n3fnn4qdknp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdpN82diMmAqqHvBHi5qwveYYRM8fV7bg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "226283159018-h70nhj6ebql8kvsg4rip7n3fnn4qdknp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "226283159018-dr6is3pa6qn0g41rh2rcdjno2iulkbco.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.comWeb"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
